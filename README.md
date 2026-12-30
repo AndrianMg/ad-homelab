@@ -60,7 +60,7 @@ ad-homelab/
 ├── evidence/
 │   └── domain-admins-review.csv    written by 07-Access-Review.ps1
 └── docs/
-    └── screenshots/
+    └── screenshots/                41 screenshots, numbered in build order
 ```
 
 ## Running the scripts
@@ -197,7 +197,34 @@ Hybrid identity: syncing `lab.internal` users to Microsoft Entra ID with Entra C
 
 ## Screenshots
 
-See [`docs/screenshots`](docs/screenshots): domain health checks, the OU tree, the DHCP lease, the domain join, `gpresult`, the mapped drive and denied access, the logon banner, and the Security events for each drill.
+Every step is backed by a screenshot in [`docs/screenshots`](docs/screenshots), numbered in the order the lab was built.
+
+<table>
+<tr>
+<td width="50%"><img src="docs/screenshots/32-drill-lockout-4740.png" alt="Event 4740 showing Caller Computer Name CLIENT01"><br><sub>Lockout traced to CLIENT01 (event 4740)</sub></td>
+<td width="50%"><img src="docs/screenshots/37-troubleshoot-dhcp-log-50-56-55.png" alt="DHCP audit log showing events 50, 56 and 55"><br><sub>DHCP log: authorisation failure, then authorised</sub></td>
+</tr>
+<tr>
+<td><img src="docs/screenshots/24-finance-drive-mapped-efraser.png" alt="F: drive mapped for a Finance user"><br><sub>GPO drive map for a Finance user</sub></td>
+<td><img src="docs/screenshots/28-sales-access-denied-finance.png" alt="Sales user denied access to the Finance share"><br><sub>Sales user denied on the Finance share</sub></td>
+</tr>
+</table>
+
+<details>
+<summary>Full list (41)</summary>
+
+| Stage | Screenshots |
+| --- | --- |
+| Build and network | [01](docs/screenshots/01-server-2025-desktop-experience.png) Server 2025 install · [02](docs/screenshots/02-virtualbox-adlab-nat-network.png) ADLab NAT Network, DHCP off · [03](docs/screenshots/03-dc01-static-ip-verified.png) static IP verified |
+| Domain controller | [04](docs/screenshots/04-adds-role-installed-dc01.png) AD DS role · [05](docs/screenshots/05-domain-signin-after-promotion.png) first domain sign-in · [06](docs/screenshots/06-dns-forwarders.png) DNS forwarders · [07](docs/screenshots/07-domain-health-checks.png) health checks · [08](docs/screenshots/08-sysvol-netlogon-shares.png) SYSVOL and NETLOGON |
+| Directory | [09](docs/screenshots/09-script-ous-and-groups.png) OUs and groups · [10](docs/screenshots/10-script-users-created.png) users · [11](docs/screenshots/11-finance-group-and-redircmp.png) GG_Finance and redircmp · [12](docs/screenshots/12-admin-account-domain-admins.png) separate admin account |
+| DHCP | [13](docs/screenshots/13-dhcp-authorised.png) authorised in AD · [14](docs/screenshots/14-dhcp-scope-and-options.png) scope and options |
+| Client | [15](docs/screenshots/15-client01-nic-on-adlab.png) NIC on ADLab · [16](docs/screenshots/16-client01-domain-join.png) domain join · [17](docs/screenshots/17-client01-dhcp-address.png) DHCP address · [18](docs/screenshots/18-client01-first-signin-change-password.png) first sign-in · [19](docs/screenshots/19-client01-in-computers-ou.png) Computers OU · [20](docs/screenshots/20-dhcp-lease-client01.png) lease on DC01 |
+| Group Policy and share | [21](docs/screenshots/21-gpo-account-lockout-policy.png) lockout policy · [22](docs/screenshots/22-password-policy-check.png) policy check · [23](docs/screenshots/23-finance-share-ntfs-and-drive-map-gpo.png) NTFS permissions and drive map GPO · [24](docs/screenshots/24-finance-drive-mapped-efraser.png) F: for Finance · [25](docs/screenshots/25-gpos-created-powershell.png) GPOs in PowerShell · [26](docs/screenshots/26-logon-banner-client01.png) logon banner · [27](docs/screenshots/27-sales-control-panel-blocked.png) Control Panel blocked · [28](docs/screenshots/28-sales-access-denied-finance.png) access denied |
+| Drills | [29](docs/screenshots/29-audit-policy-enabled.png) auditing on · [30](docs/screenshots/30-drill-password-reset-4724.png) reset, 4724 · [31](docs/screenshots/31-drill-lockout-on-client01.png) lockout on CLIENT01 · [32](docs/screenshots/32-drill-lockout-4740.png) 4740 · [33](docs/screenshots/33-drill-unlock.png) unlock · [34](docs/screenshots/34-drill-leaver.png) leaver · [35](docs/screenshots/35-drill-leaver-events-4725-4729.png) 4725 and 4729 · [36](docs/screenshots/36-access-review.png) access review |
+| Troubleshooting | [37](docs/screenshots/37-troubleshoot-dhcp-log-50-56-55.png) DHCP log · [38](docs/screenshots/38-troubleshoot-dhcp-delayed-start.png) delayed start · [39](docs/screenshots/39-troubleshoot-client-renewed.png) client renewed · [40](docs/screenshots/40-troubleshoot-host-disk-90-percent.png) host disk at 90% · [41](docs/screenshots/41-troubleshoot-vms-moved-to-data-drive.png) VMs moved, 24% used |
+
+</details>
 
 ---
 
