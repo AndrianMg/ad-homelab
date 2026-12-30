@@ -228,4 +228,4 @@ Every step is backed by a screenshot in [`docs/screenshots`](docs/screenshots), 
 
 ---
 
-Built by Andrei Murug · [LinkedIn](https://www.linkedin.com/in/<your-profile>) · Windows Server and Windows 11 evaluation editions
+Built by Andrei Murug · [LinkedIn](https://www.linkedin.com/in/andrei-murug-105a7a120) · Windows Server and Windows 11 evaluation editions
