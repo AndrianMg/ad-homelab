@@ -224,7 +224,7 @@ Every step is backed by a screenshot in [`docs/screenshots`](docs/screenshots), 
 | Drills | [29](docs/screenshots/29-audit-policy-enabled.png) auditing on · [30](docs/screenshots/30-drill-password-reset-4724.png) reset, 4724 · [31](docs/screenshots/31-drill-lockout-on-client01.png) lockout on CLIENT01 · [32](docs/screenshots/32-drill-lockout-4740.png) 4740 · [33](docs/screenshots/33-drill-unlock.png) unlock · [34](docs/screenshots/34-drill-leaver.png) leaver · [35](docs/screenshots/35-drill-leaver-events-4725-4729.png) 4725 and 4729 · [36](docs/screenshots/36-access-review.png) access review |
 | Troubleshooting | [37](docs/screenshots/37-troubleshoot-dhcp-log-50-56-55.png) DHCP log · [38](docs/screenshots/38-troubleshoot-dhcp-delayed-start.png) delayed start · [39](docs/screenshots/39-troubleshoot-client-renewed.png) client renewed · [40](docs/screenshots/40-troubleshoot-host-disk-90-percent.png) host disk at 90% · [41](docs/screenshots/41-troubleshoot-vms-moved-to-data-drive.png) VMs moved, 24% used |
 
-</details>
+</details> 
 
 ---
 
